@@ -553,6 +553,389 @@ CCTV4K,http://www.happyic.cn:10000/udp/239.11.0.162:1025
 
 
 
+50.7
+CCTV1,http://50.7.233.114:8278/cctv1/playlist.m3u8
+CCTV2,http://50.7.233.114:8278/cctv2/playlist.m3u8
+CCTV3,http://50.7.233.114:8278/cctv3/playlist.m3u8
+CCTV4,http://50.7.233.114:8278/cctv4/playlist.m3u8
+CCTV5,http://50.7.233.114:8278/cctv5/playlist.m3u8
+CCTV5+,http://50.7.233.114:8278/cctv5plus/playlist.m3u8
+CCTV6,http://50.7.233.114:8278/cctv6/playlist.m3u8
+CCTV7,http://50.7.233.114:8278/cctv7/playlist.m3u8
+CCTV8,http://50.7.233.114:8278/cctv8/playlist.m3u8
+CCTV9,http://50.7.233.114:8278/cctv9/playlist.m3u8
+CCTV10,http://50.7.233.114:8278/cctv10/playlist.m3u8
+CCTV11,http://50.7.233.114:8278/cctv11/playlist.m3u8
+CCTV12,http://50.7.233.114:8278/cctv12/playlist.m3u8
+CCTV13,http://50.7.233.114:8278/cctv13/playlist.m3u8
+CCTV14,http://50.7.233.114:8278/cctv14/playlist.m3u8
+CCTV15,http://50.7.233.114:8278/cctv15/playlist.m3u8
+CCTV16,http://50.7.233.114:8278/cctv16/playlist.m3u8
+CCTV17,http://50.7.233.114:8278/cctv17/playlist.m3u8
+
+
+凤凰中文,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+凤凰资讯,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
+凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
+无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+明珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
+TVB Plus,http://50.7.233.114:8278/j2_twn/playlist.m3u8
+无线华丽粤,http://50.7.233.114:8278/Wlt/playlist.m3u8
+无线华丽国,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+无线娱乐新闻,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+千禧经典,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+TVB 星河 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
+HOY 78,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
+VIUTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+VIUTV 6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
+RTHK-31,http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
+RTHK-32,http://50.7.233.114:8278/rhk32_twn/playlist.m3u8
+天映频道粤,http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
+天映频道国,http://50.7.233.114:8278/Celestial/playlist.m3u8
+天映频道,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+天映经典,http://50.7.233.114:8278/Celestial2/playlist.m3u8
+美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+新加CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+新加CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+新加CHANNEL 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+八度空间,http://50.7.233.114:8278/TV8/playlist.m3u8
+Astro iQiyi 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
+Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
+Astro 欢喜,http://50.7.233.114:8278/Huahee/playlist.m3u8
+
+
+寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
+寰宇财经,http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
+中天新闻,http://50.7.233.114:8278/ctinews/playlist.m3u8
+中天亚洲,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+中天娱乐,http://50.7.233.114:8278/ctient/playlist.m3u8
+中天综合,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
+TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
+TVBS Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+TVBS新闻,http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+TVBS欢乐,http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+东森新闻,http://50.7.233.114:8278/ettvnews/playlist.m3u8
+东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+东森综合,http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
+东森戏剧,http://50.7.233.114:8278/ettvdrama/playlist.m3u8
+东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
+东森电影,http://50.7.233.114:8278/ettvmovie/playlist.m3u8
+东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+东森超视,http://50.7.233.114:8278/ettvsuper/playlist.m3u8
+中视新闻,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
+中视,http://50.7.233.114:8278/zhongshihd_twn/playlist.m3u8
+中视经典,http://50.7.233.114:8278/zhongshi_twn/playlist.m3u8
+民视,http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
+民视新闻,http://50.7.233.114:8278/ftvnew_taiwan/playlist.m3u8
+民视第一,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+民视台湾,http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
+华视,http://50.7.233.114:8278/ctshd_twn/playlist.m3u8
+台视综合,http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
+台视,http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
+台视新闻,http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
+公视台语,http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
+三立闽南,http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
+三立戏剧,http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
+三立综合,http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8
+三立都会,http://50.7.233.114:8278/sanlidouhui/playlist.m3u8
+非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
+年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
+八大第一,http://50.7.233.114:8278/badafirst/playlist.m3u8
+八大综合,http://50.7.233.114:8278/badazhonghe/playlist.m3u8
+八大戏剧,http://50.7.233.114:8278/badadrama/playlist.m3u8
+八大娱乐,http://50.7.233.114:8278/badaentertain/playlist.m3u8
+华艺综合,http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
+大爱1台,http://50.7.233.114:8278/daai_twn/playlist.m3u8
+大爱2台,http://50.7.233.114:8278/daai2_twn/playlist.m3u8
+好消息2,http://50.7.233.114:8278/good2_twn/playlist.m3u8
+阿里郎综合,http://50.7.233.114:8278/arirang_twn/playlist.m3u8
+AXN电影,http://50.7.233.114:8278/axn_twn/playlist.m3u8
+Cinemax,http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
+HBo高清,http://50.7.233.114:8278/hbohd_twn/playlist.m3u8
+HBo家庭,http://50.7.233.114:8278/fyi_twn/playlist.m3u8
+好莱电影,http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8
+龙祥电影,http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8
+龙华经典,http://50.7.233.114:8278/lunghuajingdian_twn/playlist.m3u8
+龙华戏剧,http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
+龙华电影,http://50.7.233.114:8278/xingwei_movie/playlist.m3u8
+龙华偶像,http://50.7.233.114:8278/lunghuaidol_twn/playlist.m3u8
+龙华洋片,http://50.7.233.114:8278/lunghuawestern_twn/playlist.m3u8
+纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
+纬来日本,http://50.7.233.114:8278/videolandjapan/playlist.m3u8
+纬来体育,http://50.7.233.114:8278/videolandsport/playlist.m3u8
+纬来综合,http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
+纬来育乐,http://50.7.233.114:8278/videolandyule/playlist.m3u8
+纬来精彩,http://50.7.233.114:8278/videolandspecial_twn/playlist.m3u8
+靖天国际,http://50.7.233.114:8278/jingtianintl_twn/playlist.m3u8
+靖天卡通,http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
+ELTA影剧,http://50.7.233.114:8278/eltayingju_twn/playlist.m3u8
+ELTA综合,http://50.7.233.114:8278/eltazonghe_twn/playlist.m3u8
+ELTA体育1,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+ELTA体育2,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+ELTA体育3,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+ELTA体育4,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+DAZN 1,http://50.7.233.114:8278/golfchannel_twn/playlist.m3u8
+博斯无限,http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
+博斯网球,http://50.7.233.114:8278/bositennis_twn/playlist.m3u8
+博斯运动1,http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
+博斯运动2,http://50.7.233.114:8278/bosisport2_twn/playlist.m3u8
+博斯高球1,http://50.7.233.114:8278/bosigolf1_twn/playlist.m3u8
+博斯高球2,http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
+探索亚洲,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+国家地理,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+野生动物,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+动物星球,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+美食星球,http://50.7.233.114:8278/foodplanet_twn/playlist.m3u8
+亚洲美食,http://50.7.233.114:8278/afc_twn/playlist.m3u8
+亚洲旅游,http://50.7.233.114:8278/asiatravel_twn/playlist.m3u8
+亚洲TLC,http://50.7.233.114:8278/tlc_twn/playlist.m3u8
+EYETV 旅游,http://50.7.233.114:8278/eyetvtravel_twn/playlist.m3u8
+EYETV 戏剧,http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
+MTV,http://50.7.233.114:8278/mtvhd_twn/playlist.m3u8
+Discovery,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+
+
+ABC News,http://50.7.233.114:8278/abcnews_glo/playlist.m3u8
+Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
+BBC World News,http://50.7.233.114:8278/bbcnews_twn/playlist.m3u8
+BBC World News,http://50.7.233.114:8278/Bbcnews/playlist.m3u8
+Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
+CBS HD,http://50.7.233.114:8278/cbshd_glo/playlist.m3u8
+CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
+CNA,http://50.7.233.114:8278/cna/playlist.m3u8
+CNBC,http://50.7.233.114:8278/cnbc_twn/playlist.m3u8
+CNN International,http://50.7.233.114:8278/Cnn/playlist.m3u8
+CNN backup,http://50.7.233.114:8278/cnn_twn/playlist.m3u8
+DW (Deutsch),http://50.7.233.114:8278/dw_twn/playlist.m3u8
+Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
+France 24,http://50.7.233.114:8278/france24_twn/playlist.m3u8
+NHK World,http://50.7.233.114:8278/nhkworld_japan/playlist.m3u8
+Skynews,http://50.7.233.114:8278/skynews_twn/playlist.m3u8
+
+
+爱尔达体育1台,http://50.7.233.114:8278/eltasport_twn/playlist.m3u8
+爱尔达体育2台,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+爱尔达体育3台,http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+爱尔达体育4台,http://50.7.233.114:8278/eltasport4_twn/playlist.m3u8
+Astro Arena,http://50.7.233.114:8278/Arena/playlist.m3u8
+Astro Arena 2,http://50.7.233.114:8278/Arena2/playlist.m3u8
+Astro Arena Bola 1,http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
+Astro Arena Bola 2,http://50.7.233.114:8278/Bolaarena2/playlist.m3u8
+Astro Bein sports 1,http://50.7.233.114:8278/Astrobein1/playlist.m3u8
+Astro Bein sports 2,http://50.7.233.114:8278/Astrobein2/playlist.m3u8
+Astro Bein sports 3,http://50.7.233.114:8278/Astrobein3/playlist.m3u8
+Astro Badminton 1,http://50.7.233.114:8278/go_badminton1/playlist.m3u8
+Astro Badminton 2,http://50.7.233.114:8278/go_badminton2/playlist.m3u8
+Astro Cricket,http://50.7.233.114:8278/Acricket/playlist.m3u8
+Astro EPL 1 backup,http://50.7.233.114:8278/go_assp1x/playlist.m3u8
+Astro Football,http://50.7.233.114:8278/go_assp4/playlist.m3u8
+Astro Golf,http://50.7.233.114:8278/Agolf/playlist.m3u8
+Astro Grandstand,http://50.7.233.114:8278/go_assp3/playlist.m3u8
+Astro Premier League 1,http://50.7.233.114:8278/go_assp1/playlist.m3u8
+Astro Premier League 2,http://50.7.233.114:8278/go_assp2/playlist.m3u8
+Astro Sports Plus,http://50.7.233.114:8278/go_sportsplus/playlist.m3u8
+Astro W-Sports,http://50.7.233.114:8278/go_assp5/playlist.m3u8
+Fight Sports,http://50.7.233.114:8278/Fs/playlist.m3u8
+NBA TV,http://50.7.233.114:8278/Nba/playlist.m3u8
+RTM Sports HD,http://50.7.233.114:8278/Rtmsport/playlist.m3u8
+Rugby Pass TV,http://50.7.233.114:8278/Rugbypasstv/playlist.m3u8
+Sky sports Cricket,http://50.7.233.114:8278/tiankongcricket/playlist.m3u8
+Sky sports EPL,http://50.7.233.114:8278/tiankongepl/playlist.m3u8
+Sky sports F1,http://50.7.233.114:8278/tiankongf1/playlist.m3u8
+Sky sports Main Event,http://50.7.233.114:8278/tiankongmain/playlist.m3u8
+Sky sports Mix,http://50.7.233.114:8278/tiankongmix/playlist.m3u8
+Sky sports News,http://50.7.233.114:8278/tiankongnews/playlist.m3u8
+Sony Ten 1,http://50.7.233.114:8278/ten1_raj/playlist.m3u8
+Sony Ten 2,http://50.7.233.114:8278/ten2_raj/playlist.m3u8
+Sony Ten 3,http://50.7.233.114:8278/ten3_raj/playlist.m3u8
+SPOTV 1,http://50.7.233.114:8278/go_spotv/playlist.m3u8
+SPOTV 2,http://50.7.233.114:8278/go_spotv2/playlist.m3u8
+Supersports 1,http://50.7.233.114:8278/Assp1/playlist.m3u8
+Supersports 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
+Supersports 3,http://50.7.233.114:8278/Assp3/playlist.m3u8
+Supersports 4,http://50.7.233.114:8278/Assp4/playlist.m3u8
+Tnt Sports 1,http://50.7.233.114:8278/6fac0aaead/playlist.m3u8
+TNT Sports 2,http://50.7.233.114:8278/d9a76a79cc/playlist.m3u8
+TNT Sports 3,http://50.7.233.114:8278/5fea4d73db/playlist.m3u8
+TNT Sports 4,http://50.7.233.114:8278/tntsport4/playlist.m3u8
+WWE,http://50.7.233.114:8278/Wwe/playlist.m3u8
+
+
+Animax,http://50.7.233.114:8278/Animax/playlist.m3u8
+Astrol Kplus,http://50.7.233.114:8278/Kplus/playlist.m3u8
+Axn HD,http://50.7.233.114:8278/Axn/playlist.m3u8
+Celestial Classic,http://50.7.233.114:8278/Celestial2/playlist.m3u8
+Celestial Movies HD,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
+Cinemax,http://50.7.233.114:8278/Cinemax/playlist.m3u8
+Dreamworks,http://50.7.233.114:8278/Dreamworks/playlist.m3u8
+HBO HD,http://50.7.233.114:8278/Hbo/playlist.m3u8
+HBO Family,http://50.7.233.114:8278/Hbofamily/playlist.m3u8
+HBO Hits,http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
+HBO Signature,http://50.7.233.114:8278/Hbosignature/playlist.m3u8
+Hits,http://50.7.233.114:8278/Hits/playlist.m3u8
+Hits Movie,http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
+Movies Now HD,http://50.7.233.114:8278/moviesnow_raj/playlist.m3u8
+One,http://50.7.233.114:8278/One/playlist.m3u8
+Paramount Network,http://50.7.233.114:8278/Paramountnetwork/playlist.m3u8
+Rock Actions,http://50.7.233.114:8278/Rockaction/playlist.m3u8
+Rock Entertainment,http://50.7.233.114:8278/Rockentertain/playlist.m3u8
+SCM,http://50.7.233.114:8278/Weishimovie/playlist.m3u8
+Star Movies HD,http://50.7.233.114:8278/starmovies_raj/playlist.m3u8
+Thrill,http://50.7.233.114:8278/Thrill/playlist.m3u8
+tvN Movie,http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
+Warner TV,http://50.7.233.114:8278/WarnerTV/playlist.m3u8
+
+
+Animal_Planet,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
+Animal Planet (Eng),http://50.7.233.114:8278/AnimalPlanet/playlist.m3u8
+BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
+BBC Earth Lifestyle,http://50.7.233.114:8278/bbclifestyle_twn/playlist.m3u8
+CI,http://50.7.233.114:8278/ci_twn/playlist.m3u8
+Discovery Asia,http://50.7.233.114:8278/discoverytwn_twn/playlist.m3u8
+Discovery HD,http://50.7.233.114:8278/discoveryhd_twn/playlist.m3u8
+Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
+Foodnetwork Hd,http://50.7.233.114:8278/Foodnetwork/playlist.m3u8
+HGTV,http://50.7.233.114:8278/HGTV/playlist.m3u8
+History,http://50.7.233.114:8278/History/playlist.m3u8
+NatGeo HD,http://50.7.233.114:8278/Natgeo/playlist.m3u8
+Natgeo_HD,http://50.7.233.114:8278/natgeohd_twn/playlist.m3u8
+NatGeo Wild HD,http://50.7.233.114:8278/Natgeowild/playlist.m3u8
+NatGeo_Wild HD,http://50.7.233.114:8278/natgeowild_twn/playlist.m3u8
+TLC,http://50.7.233.114:8278/Tlc/playlist.m3u8
+
+
+Baby TV Eng,http://50.7.233.114:8278/Babytv/playlist.m3u8
+CBeebies,http://50.7.233.114:8278/Cbeebies/playlist.m3u8
+Kids TV,http://50.7.233.114:8278/KidsTV/playlist.m3u8
+Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
+Baby TV,http://50.7.233.114:8278/babytv_twn/playlist.m3u8
+MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
+Cartoon Network,http://50.7.233.114:8278/Cn/playlist.m3u8
+Nickelodeon,http://50.7.233.114:8278/Nickelodeon/playlist.m3u8
+Nick Jr,http://50.7.233.114:8278/Nickjr/playlist.m3u8
+
+
+Channel 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+Channel 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+Channel U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+CNA backup,http://50.7.233.114:8278/cna_twn/playlist.m3u8
+MeWatch Ch 5,http://50.7.233.114:8278/Mewatch_ch5/playlist.m3u8
+MeWatch Ch 8,http://50.7.233.114:8278/Mewatch_ch8/playlist.m3u8
+MeWatch Ch U,http://50.7.233.114:8278/Mewatch_chU/playlist.m3u8
+MeWatch Suria,http://50.7.233.114:8278/Mewatch_Suria/playlist.m3u8
+MeWatch Vasantham,http://50.7.233.114:8278/Mewatch_Vasantham/playlist.m3u8
+MeWatch CNA,http://50.7.233.114:8278/Mewatch_cna/playlist.m3u8
+Suria,http://50.7.233.114:8278/Suria/playlist.m3u8
+Vasantham,http://50.7.233.114:8278/Vasantham/playlist.m3u8
+
+Astro 华丽台 HD （Wah Lai Toi）,http://50.7.233.114:8278/Wlt/playlist.m3u8
+Astro 欢喜台 HD （Hua Hee Tai）,http://50.7.233.114:8278/Huahee/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+爱奇艺 iQiyi,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+TVB Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+TVB Classic,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+TVB Entertainment,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+TVB Jade,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+TVB 星河台 Xing He,http://50.7.233.114:8278/Xinhe/playlist.m3u8
+AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
+AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
+Astro LOL,http://50.7.233.114:8278/Astro_lol/playlist.m3u8
+Astro MTV,http://50.7.233.114:8278/AstroMTV/playlist.m3u8
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+Astro Rusi,http://50.7.233.114:8278/Rusi/playlist.m3u8
+Astro Sonypix,http://50.7.233.114:8278/Asonypix/playlist.m3u8
+Al-Hijrah,http://50.7.233.114:8278/Alhijrah/playlist.m3u8
+Al-Hijrah backup,http://50.7.233.114:8278/Alhijrah_backup/playlist.m3u8
+Aura,http://50.7.233.114:8278/Aura/playlist.m3u8
+Awani,http://50.7.233.114:8278/Awani/playlist.m3u8
+Awesome TV,http://50.7.233.114:8278/Dsangat/playlist.m3u8
+Bernama,http://50.7.233.114:8278/Bernama/playlist.m3u8
+Boo,http://50.7.233.114:8278/Boo/playlist.m3u8
+Celestial Movies HD,http://50.7.233.114:8278/Celestial/playlist.m3u8
+Ceria,http://50.7.233.114:8278/Ceria/playlist.m3u8
+Citra,http://50.7.233.114:8278/AAcitra/playlist.m3u8
+Citra backup,http://50.7.233.114:8278/AAcitra1/playlist.m3u8
+Goshop,http://50.7.233.114:8278/Goshop/playlist.m3u8
+KBS World,http://50.7.233.114:8278/KBS/playlist.m3u8
+Madinah HD,http://50.7.233.114:8278/sunnah_mido/playlist.m3u8
+Mecca Live HD,http://50.7.233.114:8278/quran_mido/playlist.m3u8
+NTV7,http://50.7.233.114:8278/NTV7/playlist.m3u8
+Oasis,http://50.7.233.114:8278/Oasis/playlist.m3u8
+Prima,http://50.7.233.114:8278/Prima-0/playlist.m3u8
+Prima backup,http://50.7.233.114:8278/AAprima1/playlist.m3u8
+Prima backup 2,http://50.7.233.114:8278/AAprima/playlist.m3u8
+Rania,http://50.7.233.114:8278/Rania/playlist.m3u8
+Ria,http://50.7.233.114:8278/Ria-0/playlist.m3u8
+Ria-3,http://50.7.233.114:8278/Ria_backup/playlist.m3u8
+RTM Asean,http://50.7.233.114:8278/Rtmasean/playlist.m3u8
+Sensasi,http://50.7.233.114:8278/Sensasi/playlist.m3u8
+Siar,http://50.7.233.114:8278/Siar/playlist.m3u8
+Sony HD,http://50.7.233.114:8278/SetOne/playlist.m3u8
+TV1,http://50.7.233.114:8278/TV1/playlist.m3u8
+TV1 backup,http://50.7.233.114:8278/TV1_backup/playlist.m3u8
+TV2,http://50.7.233.114:8278/TV2/playlist.m3u8
+TV3,http://50.7.233.114:8278/TV3/playlist.m3u8
+TV3 SD,http://50.7.233.114:8278/TV3_mega/playlist.m3u8
+TV8,http://50.7.233.114:8278/TV8/playlist.m3u8
+TV9,http://50.7.233.114:8278/TV9/playlist.m3u8
+TvN,http://50.7.233.114:8278/TVN/playlist.m3u8
+WION,http://50.7.233.114:8278/Wion/playlist.m3u8
+
+
+AlQuran AlKareem,http://50.7.233.114:8278/AlQuran/playlist.m3u8
+AnTV,http://50.7.233.114:8278/Antv/playlist.m3u8
+Berita Satu,http://50.7.233.114:8278/BeritaSatu_eko/playlist.m3u8
+Daai TV,http://50.7.233.114:8278/DaaiTV/playlist.m3u8
+Entertain,http://50.7.233.114:8278/Entertain/playlist.m3u8
+EWTN,http://50.7.233.114:8278/Ewtn/playlist.m3u8
+GTV,http://50.7.233.114:8278/Gtv/playlist.m3u8
+Indosiar HD,http://50.7.233.114:8278/Indosiar/playlist.m3u8
+iNews TV,http://50.7.233.114:8278/Inewstv/playlist.m3u8
+Jak TV,http://50.7.233.114:8278/JakTV/playlist.m3u8
+JTV,http://50.7.233.114:8278/JTV_eko/playlist.m3u8
+Kompass TV,http://50.7.233.114:8278/Kompass/playlist.m3u8
+Lifestyle&amp;Fashion,http://50.7.233.114:8278/Lifestyle/playlist.m3u8
+Metro TV,http://50.7.233.114:8278/metrotv_eko/playlist.m3u8
+MNC TV,http://50.7.233.114:8278/Mnctv/playlist.m3u8
+Music TV,http://50.7.233.114:8278/MusicTV/playlist.m3u8
+Muslim TV,http://50.7.233.114:8278/MuslimTV/playlist.m3u8
+Net TV,http://50.7.233.114:8278/NetTV/playlist.m3u8
+RCTI,http://50.7.233.114:8278/Rcti/playlist.m3u8
+RTV,http://50.7.233.114:8278/Rtv/playlist.m3u8
+SCTV,http://50.7.233.114:8278/SCTV/playlist.m3u8
+Tawaf TV,http://50.7.233.114:8278/TawafTV/playlist.m3u8
+Trans 7,http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
+Transtv,http://50.7.233.114:8278/Transtv/playlist.m3u8
+TVMU,http://50.7.233.114:8278/TVMU_eko/playlist.m3u8
+Tvone,http://50.7.233.114:8278/Tvone/playlist.m3u8
+TVRI National,http://50.7.233.114:8278/TVRI/playlist.m3u8
+Vision Prime,http://50.7.233.114:8278/VisionPrime/playlist.m3u8
+
+
+Amarin,http://50.7.233.114:8278/amarin_pat/playlist.m3u8
+Channel 3 Thailand,http://50.7.233.114:8278/ch3_pat/playlist.m3u8
+Channel 5 Thailand,http://50.7.233.114:8278/ch5_pat/playlist.m3u8
+Channel 7 Thailand,http://50.7.233.114:8278/ch7_pat/playlist.m3u8
+Channel 8 Thailand,http://50.7.233.114:8278/ch8_pat/playlist.m3u8
+Gmm Channel,http://50.7.233.114:8278/gmmchannel_pat/playlist.m3u8
+GmmOne,http://50.7.233.114:8278/gmmone_pat/playlist.m3u8
+MCOT HD Thailand-1,http://50.7.233.114:8278/mcot_pat/playlist.m3u8
+Mono,http://50.7.233.114:8278/mono_pat/playlist.m3u8
+Nation,http://50.7.233.114:8278/nation_pat/playlist.m3u8
+Nbt,http://50.7.233.114:8278/nbt_pat/playlist.m3u8
+New,http://50.7.233.114:8278/new_pat/playlist.m3u8
+PPTV Thailand1,http://50.7.233.114:8278/pptv_pat/playlist.m3u8
+Thai Thai,http://50.7.233.114:8278/thaithai_pat/playlist.m3u8
+Thairath,http://50.7.233.114:8278/thairath_pat/playlist.m3u8
+Tnn24,http://50.7.233.114:8278/tnn24_pat/playlist.m3u8
+tpbs,http://50.7.233.114:8278/tpbs_pat/playlist.m3u8
+TPTV,http://50.7.233.114:8278/tptv_pat/playlist.m3u8
+Workpoint,http://50.7.233.114:8278/workpoint_pat/playlist.m3u8
 
 
 
